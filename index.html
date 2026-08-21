@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Journey Through Indian Art — Interactive Digital Museum</title>
+<meta name="description" content="An interactive digital museum exploring 5000+ years of Indian art, from prehistoric rock paintings to the modern era.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ LOADING SCREEN ============ -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <span class="loader__motif" aria-hidden="true">
+      <svg viewBox="0 0 120 120" width="64" height="64"><circle cx="60" cy="60" r="46" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="3" fill="currentColor"/></svg>
+    </span>
+    <h1 class="loader__title">INDIAN ART</h1>
+    <p class="loader__subtitle">An Interactive Journey Through Time</p>
+    <div class="loader__bar"><div class="loader__bar-fill" id="loaderFill"></div></div>
+  </div>
+</div>
+
+<!-- ============ NAVIGATION ============ -->
+<header class="nav" id="siteNav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo">
+      <span>INDIAN ART</span>
+      <span class="nav__logo-sub">TIMELINE</span>
+    </a>
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#top">Home</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#artifacts">Artifacts</a>
+      <a href="#periods">Periods</a>
+      <a href="#about">About</a>
+      <a href="#references">References</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="hero__pattern" aria-hidden="true"></div>
+    <div class="hero__content">
+      <p class="eyebrow">A Curated Digital Exhibition</p>
+      <h1 class="hero__title">A Journey Through<br>Indian&nbsp;Art</h1>
+      <p class="hero__subtitle">Thousands of years. Countless stories. One extraordinary artistic heritage.</p>
+      <p class="hero__lede">From prehistoric rock paintings to modern Indian art — explore the people, places, techniques and ideas that shaped India's visual culture.</p>
+      <div class="hero__ctas">
+        <a href="#timeline" class="btn btn--primary">Explore Timeline →</a>
+        <a href="#artifacts" class="btn btn--ghost">View Artifacts</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div class="stat"><span class="stat__num">5000+</span><span class="stat__label">Years (approx.)</span></div>
+      <div class="stat"><span class="stat__num">10</span><span class="stat__label">Major Periods</span></div>
+      <div class="stat"><span class="stat__num" id="heroArtifactCount">—</span><span class="stat__label">Curated Artifacts</span></div>
+      <div class="stat"><span class="stat__num">Many</span><span class="stat__label">Artistic Traditions</span></div>
+    </div>
+    <a href="#intro" class="hero__scroll" aria-label="Scroll to introduction"><span></span></a>
+  </section>
+
+  <!-- ============ INTRODUCTION ============ -->
+  <section class="intro" id="intro">
+    <div class="section-inner intro__grid">
+      <div class="intro__text">
+        <p class="eyebrow">Requirement — Educational Purpose</p>
+        <h2 class="section-title">Art Across Time</h2>
+        <p>Indian art has unfolded across prehistoric, ancient, medieval, colonial and modern periods — yet these traditions were rarely isolated. Painters, sculptors and artisans in different regions and centuries frequently borrowed, responded to and built upon one another, so the timeline below should be read as overlapping currents rather than a strict, single line.</p>
+        <p>This exhibition curates a small, representative set of milestones. It is not a complete history — it is an invitation to look closely, and to keep exploring beyond what's shown here.</p>
+      </div>
+      <div class="intro__steps">
+        <div class="step"><span class="step__num">01</span><h3>Explore</h3><p>Move through the interactive timeline and meet each period.</p></div>
+        <div class="step"><span class="step__num">02</span><h3>Discover</h3><p>Open artifacts to see their imagery, materials and context.</p></div>
+        <div class="step"><span class="step__num">03</span><h3>Understand</h3><p>Connect artworks to the history and ideas behind them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TIMELINE ============ -->
+  <section class="timeline-section" id="timeline">
+    <div class="section-inner">
+      <p class="eyebrow">Requirement — Interactive Digital Timeline</p>
+      <h2 class="section-title">5000+ Years of Artistic Heritage</h2>
+      <p class="section-sub">Select a period to move through the journey below. Dates are approximate and periods often overlapped.</p>
+    </div>
+
+    <div class="timeline-progress-wrap" aria-hidden="true">
+      <div class="timeline-progress-track"><div class="timeline-progress-fill" id="timelineProgressFill"></div></div>
+    </div>
+
+    <div class="timeline" id="timelineNodes" role="tablist" aria-label="Historical periods"></div>
+
+    <div class="timeline-panel" id="timelinePanel">
+      <!-- populated by JS -->
+    </div>
+  </section>
+
+  <!-- ============ PERIOD INDICATOR (scroll spy) ============ -->
+  <div class="period-indicator" id="periodIndicator" aria-live="polite">
+    <span class="period-indicator__eyebrow">You are exploring</span>
+    <span class="period-indicator__name" id="periodIndicatorName">—</span>
+  </div>
+
+  <!-- ============ PERIOD SECTIONS ============ -->
+  <section class="periods" id="periods">
+    <div class="section-inner">
+      <p class="eyebrow">Requirement — Historical Context</p>
+      <h2 class="section-title">The Periods, In Depth</h2>
+    </div>
+    <div id="periodSections"><!-- populated by JS --></div>
+  </section>
+
+  <!-- ============ ARTIFACT EXPLORER ============ -->
+  <section class="explorer" id="artifacts">
+    <div class="section-inner">
+      <p class="eyebrow">Requirement — Virtual Artifact Collection &amp; Clickable Artifacts</p>
+      <h2 class="section-title">Explore the Collection</h2>
+
+      <div class="explorer__controls">
+        <div class="search-bar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input type="text" id="searchInput" placeholder="Search artifacts, periods or traditions…" aria-label="Search artifacts">
+        </div>
+        <button class="btn btn--outline" id="randomBtn">Discover a Random Artifact</button>
+      </div>
+
+      <div class="filters" id="filters">
+        <div class="filter-group">
+          <span class="filter-group__label">Period</span>
+          <div class="filter-chips" id="filterPeriod" data-filter="period"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group__label">Art Form</span>
+          <div class="filter-chips" id="filterArtForm" data-filter="artForm"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group__label">Material</span>
+          <div class="filter-chips" id="filterMaterial" data-filter="material"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-group__label">Region</span>
+          <div class="filter-chips" id="filterRegion" data-filter="region"></div>
+        </div>
+        <button class="btn btn--text" id="clearFiltersBtn">Clear Filters</button>
+      </div>
+
+      <p class="explorer__count" id="resultCount" aria-live="polite"></p>
+
+      <div class="artifact-grid" id="artifactGrid"></div>
+    </div>
+  </section>
+
+  <!-- ============ COMPARISON ============ -->
+  <section class="compare" id="compare">
+    <div class="section-inner">
+      <p class="eyebrow">Compare</p>
+      <h2 class="section-title">Artifact Comparison</h2>
+      <p class="section-sub">Choose two artifacts from the collection above to compare them side by side.</p>
+      <div class="compare__pickers">
+        <div class="compare__picker">
+          <label for="compareA">Artifact 1</label>
+          <select id="compareA"></select>
+        </div>
+        <div class="compare__vs">vs</div>
+        <div class="compare__picker">
+          <label for="compareB">Artifact 2</label>
+          <select id="compareB"></select>
+        </div>
+      </div>
+      <div class="compare__table-wrap" id="compareTableWrap"></div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="stats-section">
+    <div class="section-inner stats-grid" id="statsGrid"></div>
+  </section>
+
+  <!-- ============ EDUCATIONAL INSIGHTS ============ -->
+  <section class="learn" id="learn">
+    <div class="section-inner">
+      <p class="eyebrow">Requirement — Educational Purpose</p>
+      <h2 class="section-title">What Can We Learn?</h2>
+      <div class="learn__grid">
+        <div class="learn__card">
+          <span class="learn__num">01</span>
+          <h3>Continuity</h3>
+          <p>How artistic ideas — motifs, techniques, materials — evolved and re-emerged across centuries.</p>
+        </div>
+        <div class="learn__card">
+          <span class="learn__num">02</span>
+          <h3>Diversity</h3>
+          <p>How geography and culture shaped distinct regional and dynastic traditions.</p>
+        </div>
+        <div class="learn__card">
+          <span class="learn__num">03</span>
+          <h3>Innovation</h3>
+          <p>How artists experimented with new materials, techniques and forms over time.</p>
+        </div>
+        <div class="learn__card">
+          <span class="learn__num">04</span>
+          <h3>Cultural Memory</h3>
+          <p>How artworks preserve stories, beliefs and social history across generations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="section-inner about__grid">
+      <div>
+        <p class="eyebrow">About This Experience</p>
+        <h2 class="section-title">A Curated Educational Timeline</h2>
+        <p>This website was built for a college assignment on interactive digital timelines, to help students explore selected milestones in Indian art history through a museum-style interface.</p>
+        <p class="about__disclaimer"><strong>This timeline represents selected examples and does not attempt to cover the complete history of Indian art.</strong></p>
+      </div>
+      <div class="about__objectives">
+        <h3>Learning Objectives</h3>
+        <ul>
+          <li>Understand the chronological development of Indian art</li>
+          <li>Identify significant artworks and artifacts</li>
+          <li>Connect art with historical and geographic context</li>
+          <li>Explore regional and dynastic diversity</li>
+          <li>Understand the cultural significance of key traditions</li>
+        </ul>
+        <div class="about__academic">
+          <p><strong>Student Name:</strong> D SAI SRI HARSHIT</p>
+          <p><strong>Register Number:</strong> RA2411030010053</p>
+          <p><strong>Course / Department:</strong> [Course / Department]</p>
+          <p><strong>College Name:</strong> [College Name]</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="requirements section-inner">
+      <h3 class="requirements__title">Assignment Requirements — CO1, Interactive Timeline with Artifacts</h3>
+      <div class="requirements__grid">
+        <div class="req"><span class="req__num">1</span><p>Interactive Digital Timeline</p></div>
+        <div class="req"><span class="req__num">2</span><p>Virtual Artifact Collection</p></div>
+        <div class="req"><span class="req__num">3</span><p>Clickable Artifacts</p></div>
+        <div class="req"><span class="req__num">4</span><p>Historical Context</p></div>
+        <div class="req"><span class="req__num">5</span><p>Educational Purpose</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ REFERENCES ============ -->
+  <section class="references" id="references">
+    <div class="section-inner">
+      <p class="eyebrow">References</p>
+      <h2 class="section-title">Sources &amp; Further Reading</h2>
+      <p class="section-sub">Historical information was drawn from, or can be verified against, the following institutions and archives.</p>
+      <ul class="references__list">
+        <li><strong>Archaeological Survey of India</strong> — asi.nic.in</li>
+        <li><strong>National Museum, New Delhi</strong> — nationalmuseumindia.gov.in</li>
+        <li><strong>UNESCO World Heritage Centre</strong> — whc.unesco.org</li>
+        <li><strong>The Metropolitan Museum of Art</strong> — metmuseum.org</li>
+        <li><strong>The British Museum</strong> — britishmuseum.org</li>
+        <li><strong>Google Arts &amp; Culture</strong> — artsandculture.google.com</li>
+        <li><strong>Wikimedia Commons</strong> (public-domain &amp; openly licensed images) — commons.wikimedia.org</li>
+      </ul>
+      <p class="references__note">Images used are sourced from Wikimedia Commons under their respective public-domain or Creative Commons licenses, or shown as labelled placeholders where a verified open-license image was not used. This is a student project and is not affiliated with any museum or institution named above.</p>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="section-inner footer__grid">
+    <div>
+      <p class="footer__title">Interactive Indian Art Timeline</p>
+      <p class="footer__sub">Exploring India's artistic heritage through time.</p>
+    </div>
+    <nav class="footer__links" aria-label="Footer">
+      <a href="#top">Home</a>
+      <a href="#timeline">Timeline</a>
+      <a href="#artifacts">Artifacts</a>
+      <a href="#periods">Periods</a>
+      <a href="#about">About</a>
+      <a href="#references">References</a>
+    </nav>
+    <div class="footer__academic">
+      <p>D SAI SRI HARSHIT</p>
+      <p>RA2411030010053</p>
+      <p>[Course / Department]</p>
+      <p>[College Name]</p>
+    </div>
+  </div>
+  <p class="footer__bottom">Academic Project • Indian Art History</p>
+</footer>
+
+<!-- ============ ARTIFACT MODAL ============ -->
+<div class="modal" id="artifactModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal__backdrop" id="modalBackdrop"></div>
+  <div class="modal__panel">
+    <button class="modal__close" id="modalClose" aria-label="Close">✕</button>
+    <button class="modal__nav modal__nav--prev" id="modalPrev" aria-label="Previous artifact">←</button>
+    <button class="modal__nav modal__nav--next" id="modalNext" aria-label="Next artifact">→</button>
+    <div class="modal__scroll" id="modalScroll"><!-- populated by JS --></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
