@@ -86,7 +86,7 @@ const artifacts = [
   {
     id:"bhimbetka", name:"Bhimbetka Rock Paintings", period:"prehistoric", date:"c. 10,000 – 1500 BCE (painted over many centuries)",
     region:"Central India", artForm:"Rock Art", material:"Natural pigments",
-    image: wm("Bhimbetka Cave Paintings.jpg"),
+    image: "images/bhimbetka.jpg",
     summary:"Layered rock-shelter paintings depicting hunting scenes, dancing figures and animals, built up over an extremely long span of time.",
     historicalContext:"The Bhimbetka rock shelters, in present-day Madhya Pradesh, contain paintings that were added to across many generations, from the deepest prehistoric layers into more recent centuries. They are commonly dated across a very wide range because of this continuous reuse.",
     artisticFeatures:"Figures are rendered as bold outlines and silhouettes using red and white mineral pigments, with scenes of hunting, communal dance and animals such as bison and deer.",
@@ -97,7 +97,7 @@ const artifacts = [
   {
     id:"dancing-girl", name:"Dancing Girl of Mohenjo-daro", period:"indus", date:"c. 2500 BCE",
     region:"Mohenjo-daro (Indus Valley)", artForm:"Sculpture", material:"Bronze",
-    image: wm("Dancing Girl of Mohenjo-daro.jpg"),
+    image: "images/dancing_girl.jpg",
     summary:"A small bronze figure of a standing girl, cast using the lost-wax technique, widely regarded as a landmark of early Indian sculpture.",
     historicalContext:"Excavated at Mohenjo-daro in the 1920s, the figure is generally attributed to the mature phase of the Indus Valley Civilization and is one of very few surviving bronze figures from the period.",
     artisticFeatures:"The relaxed, confident pose and naturalistic proportions demonstrate an advanced understanding of the human form for such an early date.",
@@ -108,7 +108,7 @@ const artifacts = [
   {
     id:"priest-king", name:"Priest-King Figure", period:"indus", date:"c. 2000–1900 BCE",
     region:"Mohenjo-daro (Indus Valley)", artForm:"Sculpture", material:"Stone",
-    image:null,
+    image: "images/priest_king.jpg",
     summary:"A small steatite bust of a bearded man in a patterned robe, one of the best-known sculptural finds from Mohenjo-daro.",
     historicalContext:"Discovered at Mohenjo-daro, the figure's modern nickname reflects a scholarly guess about its status rather than a confirmed identity; its actual role in Indus society is not established.",
     artisticFeatures:"Carved with a trefoil-patterned robe, half-closed eyes and a neatly combed beard, in a restrained, formal style.",
@@ -119,7 +119,7 @@ const artifacts = [
   {
     id:"indus-seals", name:"Indus Valley Seals", period:"indus", date:"c. 2600–1900 BCE",
     region:"Indus Valley Civilization sites", artForm:"Decorative Art", material:"Stone",
-    image:null,
+    image: "images/indus_seals.jpg",
     summary:"Small carved steatite seals bearing animal motifs and an undeciphered script, used across Indus Valley cities.",
     historicalContext:"Thousands of seals have been found at sites such as Mohenjo-daro, Harappa and Dholavira, generally dated to the mature Harappan phase.",
     artisticFeatures:"Finely incised animals — including the enigmatic 'unicorn' bull — paired with rows of undeciphered script symbols.",
@@ -130,7 +130,7 @@ const artifacts = [
   {
     id:"lion-capital", name:"Lion Capital of Ashoka", period:"mauryan", date:"c. 250 BCE",
     region:"Sarnath", artForm:"Sculpture", material:"Stone",
-    image: wm("Sarnath capital.jpg"),
+    image: "images/lion_capital.jpg",
     summary:"A mirror-polished sandstone capital of four addorsed lions, originally crowning an Ashokan pillar at Sarnath.",
     historicalContext:"Commissioned by Emperor Ashoka, generally dated to around the third century BCE, to mark the site associated with the Buddha's first sermon.",
     artisticFeatures:"Four lions stand back-to-back above a frieze of animals and wheels, resting on an inverted lotus, all achieved with a distinctive high polish.",
@@ -141,7 +141,7 @@ const artifacts = [
   {
     id:"ashokan-pillar", name:"Ashokan Pillar Tradition", period:"mauryan", date:"c. 250 BCE",
     region:"Across the Mauryan Empire", artForm:"Architecture", material:"Stone",
-    image:null,
+    image: "images/ashokan_pillar.jpg",
     summary:"A tradition of tall, polished monolithic sandstone pillars erected across the Mauryan Empire, inscribed with edicts.",
     historicalContext:"Commonly dated to Ashoka's reign, these pillars were placed at significant sites to communicate ethical and administrative edicts to the public.",
     artisticFeatures:"Single-stone shafts with a distinctive mirror-like polish, topped by carved animal capitals.",
@@ -152,7 +152,7 @@ const artifacts = [
   {
     id:"sarnath-buddha", name:"Sarnath Buddha", period:"gupta", date:"c. 5th century CE",
     region:"Sarnath", artForm:"Sculpture", material:"Stone",
-    image:null,
+    image: "images/sarnath_buddha.jpg",
     summary:"A refined Gupta-period sculpture of the Buddha in the teaching gesture, regarded as a high point of classical Indian sculpture.",
     historicalContext:"Generally dated to the Gupta period and associated with the sculptural workshops of Sarnath, near the site of the Buddha's first sermon.",
     artisticFeatures:"Serene facial expression, smooth idealized form and finely carved halo, exemplifying the balanced 'Sarnath style'.",
@@ -163,7 +163,7 @@ const artifacts = [
   {
     id:"ajanta", name:"Ajanta Cave Paintings", period:"medieval", date:"c. 2nd century BCE – 5th century CE",
     region:"Aurangabad, Maharashtra", artForm:"Painting", material:"Natural pigments",
-    image: wm("Aurangabad - Ajanta Caves (13).JPG"),
+    image: "images/ajanta.jpg",
     summary:"Elaborate narrative murals covering the walls and ceilings of Buddhist rock-cut caves, depicting Jataka tales and courtly life.",
     historicalContext:"Painted across two main phases spanning several centuries, the caves were carved into a horseshoe-shaped cliff and later rediscovered in the 19th century.",
     artisticFeatures:"Fluid line work, naturalistic figures, rich narrative compositions and skilled use of shading to suggest volume.",
@@ -174,7 +174,7 @@ const artifacts = [
   {
     id:"ellora", name:"Ellora Cave Sculptures", period:"medieval", date:"c. 6th – 10th century CE",
     region:"Aurangabad, Maharashtra", artForm:"Sculpture", material:"Stone",
-    image:null,
+    image: "images/ellora.jpg",
     summary:"A vast complex of rock-cut Buddhist, Hindu and Jain shrines carved directly from basalt cliff rock, including the monolithic Kailasa temple.",
     historicalContext:"Excavated across several centuries by different patrons and traditions, reflecting a period of religious coexistence in the region.",
     artisticFeatures:"Monumental relief carving, entire temples carved from single rock formations, and dynamic narrative sculpture.",
@@ -185,7 +185,7 @@ const artifacts = [
   {
     id:"nataraja", name:"Chola Nataraja Bronze", period:"chola", date:"c. 10th – 12th century CE",
     region:"Tamil Nadu", artForm:"Metalwork", material:"Bronze",
-    image: wm("NatarajaMET.JPG"),
+    image: "images/nataraja.jpg",
     summary:"A lost-wax cast bronze depicting Shiva as Nataraja, Lord of the Dance, encircled by a ring of flame.",
     historicalContext:"Chola-period bronzes of this type were generally created for temple processions and worship, with production centred in Tamil Nadu.",
     artisticFeatures:"Dynamic balance, a perfect circle of flame framing the figure, and precise lost-wax casting technique.",
@@ -196,7 +196,7 @@ const artifacts = [
   {
     id:"mughal-miniature", name:"Mughal Miniature Painting (Akbarnama tradition)", period:"mughal", date:"c. 16th – 17th century CE",
     region:"Mughal court centres", artForm:"Manuscript Art", material:"Paper",
-    image:null,
+    image: "images/mughal_miniature.jpg",
     summary:"Densely detailed illustrated manuscript pages produced for the Mughal court, combining Persian technique with Indian subject matter.",
     historicalContext:"Manuscripts such as the Akbarnama were produced by court workshops employing many specialist artists working collaboratively on a single page.",
     artisticFeatures:"Fine brushwork, layered compositions, rich mineral pigments and gold detailing, often combining multiple scenes on one page.",
@@ -207,7 +207,7 @@ const artifacts = [
   {
     id:"rajput-krishna", name:"Krishna & Radha Miniature Painting", period:"rajput", date:"c. 17th – 19th century CE",
     region:"Rajasthan / Pahari hill states", artForm:"Painting", material:"Paper",
-    image:null,
+    image: "images/rajput_krishna.jpg",
     summary:"Vividly coloured miniature paintings depicting the devotional romance of Krishna and Radha, produced across Rajput and Pahari courts.",
     historicalContext:"Regional courts commonly commissioned these works, often illustrating poetic texts such as the Gita Govinda across the 17th–19th centuries.",
     artisticFeatures:"Flat vivid colour fields, lyrical figure poses, decorative borders and stylised landscape settings.",
@@ -218,7 +218,7 @@ const artifacts = [
   {
     id:"rajput-pahari", name:"Rajput & Pahari Painting Tradition", period:"rajput", date:"c. 1500 – 1900 CE",
     region:"Rajasthan / Himalayan foothills", artForm:"Painting", material:"Paper",
-    image:null,
+    image: "images/rajput_pahari.jpg",
     summary:"A broad regional painting tradition spanning multiple courts, encompassing devotional, courtly and literary subjects.",
     historicalContext:"Distinct schools developed at courts such as Mewar, Kishangarh, Kangra and Basohli over several centuries, each with its own stylistic identity.",
     artisticFeatures:"Regional variety in colour, composition and figure style, unified by a shared miniature painting technique.",
@@ -229,7 +229,7 @@ const artifacts = [
   {
     id:"company-school", name:"Company School Painting", period:"colonial", date:"c. 18th – 19th century CE",
     region:"Calcutta, Patna, Delhi, Madras", artForm:"Painting", material:"Paper",
-    image:null,
+    image: "images/company_school.jpg",
     summary:"A hybrid painting style developed by Indian artists working for European patrons, documenting natural history, occupations and daily life.",
     historicalContext:"Company painting emerged as Indian artists adapted traditional miniature techniques to the tastes and commissions of colonial-era patrons.",
     artisticFeatures:"Watercolour technique, documentary detail, and a blend of Indian pictorial convention with European illustrative style.",
@@ -240,7 +240,7 @@ const artifacts = [
   {
     id:"ravi-varma", name:"Raja Ravi Varma — Shakuntala", period:"modern", date:"1870 (painting created)",
     region:"Travancore / Pan-India", artForm:"Painting", material:"Mixed media",
-    image: wm("Raja Ravi Varma - Mahabharata - Shakuntala.jpg"),
+    image: "images/ravi_varma.jpg",
     summary:"An oil painting by Raja Ravi Varma depicting Shakuntala, blending European academic painting technique with Indian mythological subject matter.",
     historicalContext:"Raja Ravi Varma is widely credited with popularising oil painting and academic realism for Indian mythological and historical subjects in the late 19th century.",
     artisticFeatures:"Naturalistic figure rendering, oil-on-canvas technique, and dramatic, narrative-driven composition drawn from classical literature.",
@@ -251,7 +251,7 @@ const artifacts = [
   {
     id:"jamini-roy", name:"Jamini Roy — Folk-Inspired Painting", period:"modern", date:"early–mid 20th century CE",
     region:"Bengal", artForm:"Painting", material:"Mixed media",
-    image:null,
+    image: "images/jamini_roy.jpg",
     summary:"Bold, flat-colour paintings inspired by Bengali folk (Patua) art, created as a deliberate departure from academic realism.",
     historicalContext:"Working through the early-to-mid 20th century, Jamini Roy turned toward indigenous folk traditions as part of a broader search for a distinctly Indian modern visual language.",
     artisticFeatures:"Simplified flat forms, bold outlines, and a limited, earthy colour palette drawn from folk painting conventions.",
@@ -262,7 +262,7 @@ const artifacts = [
   {
     id:"amrita-shergil", name:"Amrita Sher-Gil — Modernist Painting", period:"modern", date:"1930s CE",
     region:"Pan-India", artForm:"Painting", material:"Mixed media",
-    image:null,
+    image: "images/amrita_shergil.jpg",
     summary:"Expressive modernist paintings portraying everyday Indian life, combining European modernist training with Indian subject matter.",
     historicalContext:"Working mainly in the 1930s, Amrita Sher-Gil is generally regarded as a pioneering figure in Indian modern art following her training in Europe.",
     artisticFeatures:"Bold colour, expressive brushwork and an empathetic focus on ordinary people, particularly women, in rural and domestic settings.",
@@ -674,6 +674,22 @@ function renderCompareTable(){
   ];
 
   wrap.innerHTML = `
+    <div class="compare-visuals">
+      <div class="compare-card">
+        <div class="compare-card__img-wrap">
+          <img src="${a.image}" alt="${a.name}" loading="lazy">
+        </div>
+        <h4>${a.name}</h4>
+        <span class="compare-card__tag">${periodByKey[a.period].name}</span>
+      </div>
+      <div class="compare-card">
+        <div class="compare-card__img-wrap">
+          <img src="${b.image}" alt="${b.name}" loading="lazy">
+        </div>
+        <h4>${b.name}</h4>
+        <span class="compare-card__tag">${periodByKey[b.period].name}</span>
+      </div>
+    </div>
     <table class="compare-table">
       <thead><tr><th>Feature</th><th>${a.name}</th><th>${b.name}</th></tr></thead>
       <tbody>
